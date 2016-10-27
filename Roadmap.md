@@ -1,4 +1,4 @@
-@karthikz - to provide feedback on Release roadmap prioritization
+@team - to provide feedback on Release roadmap prioritization
 
 P0 feature will block the milestone; we will delay the milestone date until the feature is shipped.
 
